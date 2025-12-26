@@ -31,4 +31,8 @@ const errorHandler = (err, req, res, next) => {
     });
 };
 
+// add another error handling function
+
+// completing all the functionality of errors 
+
 module.exports = errorHandler;
